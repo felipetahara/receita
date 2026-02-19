@@ -28,51 +28,117 @@
     --Rose50: hsl(330, 100%, 98%);
 }
 
-body {
-    background-color: var(--Stone100);
-    margin: 0;
+*::after {
     padding: 0;
-    display: flex;
+    margin: 0;
     box-sizing: border-box;
-    align-items: center;
-    height: 100vh;
-    justify-content: center;
-    width: 100vh;
-    max-width: 340px;
-    max-height: 700px;
 }
 
-.geral {
-    background-color: var(--White);
+body {
+    font-family: Outfit, sans-serif;
+    font-weight: 400;
+    background-color: var(--Stone100);
+    display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
+    min-height: 100svh;
 }
 
-h1 {
+.principal {
+    width: 700px;
+    background-color: var(--White);
+    margin: 120px 350px;
+    border-radius: 20px;
+    padding: 40px;
+
+
+}
+
+#imagem {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+#titulo {
+    font-size: 30px;
+    margin: 2rem 0 1rem 0;
+}
+
+h1, h2 {
     font-family: "Young Serif", serif;
-    text-align: left;
+    font-weight: 400;
+
 }
 
 h2 {
-    font-family: "Young Serif", serif;
-    text-align: left;
     color: var(--Brown800);
 }
 
 h3 {
-    font-family: "Outfit", sans-serif;
+    font-size: 18px;
     color: var(--Rose800);
+    margin-bottom: 15px;
+}
+
+.preparo {
+    background-color: var(--Rose50);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+#info {
+    padding: 8px 0 0 24px;
+}
+
+#ingredientes {
+    padding-bottom: 10px;
+}
+
+#instrucao, #nutri {
+    border-top: 1px solid var(--Stone600);
+    margin: 25px 0 0px 0;
+    padding: 25px 0 15px 0;
 }
 
 p {
-    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+    margin-bottom: 25px;
 }
 
-ul {
-    font-family: "Outfit", sans-serif;
+p, li, td {
+    color: var(--Stone600);
 }
 
-ol {
-    font-family: "Outfit", sans-serif;
-    text-align: justify;
+ul, ol {
+    padding-left: 25px;
+}
+
+ul li {
+    padding-left: 15px;
+    line-height: 30px;
+}
+
+ol li {
+    padding: 0 0 10px 15px;
+    line-height: 20px;
+}
+
+table {
+    table-layout: fixed;
+    width: 600px;
+    border-collapse: collapse;
+}
+
+table td {
+    text-indent: 40px;
+    border-bottom: 1px solid var(--Stona150);
+    padding: 12px 0 15px 0;
+}
+
+.medida {
+    color: var(--Brown800);
+    font-weight: 700;
 }
